@@ -3,7 +3,7 @@
 
 ### Step 1
 Open Adobe InDesign and select the desired size of your document. 
-
+![](https://github.com/jadamuguluma/Software-Documentation/blob/main/Create.JPG)
 
 ### Step 2
 Select the Type Tool from the toolbox to the left of the screen. 
